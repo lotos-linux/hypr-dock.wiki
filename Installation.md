@@ -1,6 +1,6 @@
-### Сборка из исходного кода
+## Сборка из исходного кода
 
-Простоя установка
+### Простоя установка
 ```bash
 git clone https://github.com/lotos-linux/hypr-dock.git
 cd hypr-dock
@@ -8,24 +8,24 @@ make get
 make build
 make install
 ```
+_*Первая компиляция может занимать неприлично много времени из за линковки gtk3_
 
-Вы также можете собрать и установить только hypr-dock или hypr-alttab
+### Cобрать и установить только hypr-dock или hypr-alttab
 ```bash
 make build-dock
 make install-dock
 ```
-
 ```bash
 make build-alttab
 make install-alttab
 ```
 
-Удаление
+### Удаление
 ```bash
 make uninstall
 ```
 
-### Полный список целей make
+## Полный список целей make
 - `make get` - получить зависимости
 - `make build` - скомпилировать все
 - `make build-dock` - скомпилировать hypr-dock
