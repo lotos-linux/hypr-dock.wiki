@@ -22,7 +22,7 @@ The dock can launch even in the absence of a configuration file and theme. In th
 | **Margin** | Margin from the edge of the screen. | Number (px) | `8` | `8` |
 | **ContextPos** | Distance of the context menu from the dock window. | Number (px) | `5` | `5` |
 
-#### **Section: [General.preview]** (Window Previews)
+#### **Section: [General.preview]**
 
 | Parameter | Description | Allowed Values | Default Value | Current Value |
 | :--- | :--- | :--- | :--- | :--- |
