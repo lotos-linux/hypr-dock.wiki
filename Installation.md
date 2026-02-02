@@ -25,7 +25,7 @@ make install-alttab
 make uninstall
 ```
 
-## Полный список целей make
+### Полный список целей make
 - `make get` - получить зависимости
 - `make build` - скомпилировать все
 - `make build-dock` - скомпилировать hypr-dock
