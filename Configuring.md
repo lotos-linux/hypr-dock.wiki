@@ -1,13 +1,11 @@
-### **Configuration and First Launch**
+## **Configuration and First Launch**
 
 Default settings are stored in the `/etc/hypr-dock` directory (created during installation).
 On first launch, a user configuration file is created in `~/.config/hypr-dock` by copying from the system directory.
 
 The dock can launch even in the absence of a configuration file and theme. In this case, hardcoded default settings and the standard GTK theme will be used. However, in this mode, window indicators will not be displayed.
 
-### **Configuration Parameters**
-
----
+## **Hypr-Dock Configuration Parameters**
 
 #### **Section: [General]**
 
@@ -24,8 +22,6 @@ The dock can launch even in the absence of a configuration file and theme. In th
 | **Margin** | Margin from the edge of the screen. | Number (px) | `8` | `8` |
 | **ContextPos** | Distance of the context menu from the dock window. | Number (px) | `5` | `5` |
 
----
-
 #### **Section: [General.preview]** (Window Previews)
 
 | Parameter | Description | Allowed Values | Default Value | Current Value |
@@ -37,7 +33,6 @@ The dock can launch even in the absence of a configuration file and theme. In th
 | **HideDelay** | Delay before hiding the preview. | Number (milliseconds) | `350` | `350` |
 | **MoveDelay** | Delay for updating the preview on mouse movement. | Number (milliseconds) | `100` | `100` |
 
----
 
 #### **Explanation of Preview Modes (`Mode`):**
 *   **`none`** — Preview disabled, text menus are shown.
@@ -48,3 +43,16 @@ The dock can launch even in the absence of a configuration file and theme. In th
 **_BY SETTING `Mode` TO `live` OR `static` YOU AGREE TO THE CAPTURE OF WINDOW CONTENTS._**
 **_THE "HYPR-DOCK" PROGRAM DOES NOT COLLECT, STORE, OR TRANSMIT ANY DATA._**
 **_WINDOW CAPTURE OCCURS ONLY FOR THE DURATION OF THE THUMBNAIL DISPLAY!_**
+
+---
+
+## **Hypr-Alttab Configuration Parameters**
+
+#### **Section: [General]**
+
+| Parameter | Default | Description |
+| :--- | :--- | :--- |
+| `widthPercent` | `100` | Width of the overlay (screen percentage) |
+| `heightPercent`| `60` | Height of the overlay |
+| `previewWidth` | `400` | Width of individual workspace cards (px) |
+| `cycleWorkspaces`| `true` | Cycle strictly between workspace cards |
