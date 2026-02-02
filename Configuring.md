@@ -1,3 +1,10 @@
+### **Configuration and First Launch**
+
+Default settings are stored in the `/etc/hypr-dock` directory (created during installation).
+On first launch, a user configuration file is created in `~/.config/hypr-dock` by copying from the system directory.
+
+The dock can launch even in the absence of a configuration file and theme. In this case, hardcoded default settings and the standard GTK theme will be used. However, in this mode, window indicators will not be displayed.
+
 ### **Configuration Parameters**
 
 ---
